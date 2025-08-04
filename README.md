@@ -20,6 +20,15 @@
 - **Wallet Integration:** Connect with MetaMask, Coinbase, and more via thirdweb.
 - **Responsive UI:** Built with Tailwind CSS and Radix UI for a modern, accessible experience.
 
+## 🔗 Contract Info
+
+| Contract Name         | Address                                      | Purpose                         |
+|----------------------|----------------------------------------------|---------------------------------|
+| `NotYourType`        | `0xad550e091e8eBa780a4D9e7ca93637685eb62938` | Main game market logic          |
+| `EtherlinkBettingToken`   | `0xd95c8A535De7b002B5F06a1729F7Ea70FF289D01` | ERC20 token used for buying option shares    |
+
+> Chain ID: `128123` (Etherlink)
+
 ## Getting Started
 
 1. **Install dependencies:**
