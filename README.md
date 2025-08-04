@@ -2,6 +2,15 @@
 
 **Not Your Type** is a web application for prediction markets and social polling, where users are rewarded for thinking differently. Built with Next.js, TypeScript, and thirdweb, it lets you participate in or create polls, vote, and earn rewards for picking the least popular option.
 
+<img width="1470" height="841" alt="Screenshot 2025-08-04 at 3 42 15 PM" src="https://github.com/user-attachments/assets/8e516608-d18d-4281-85b5-b0e51d56ea9c" />
+
+<img width="1470" height="841" alt="Screenshot 2025-08-04 at 3 42 28 PM" src="https://github.com/user-attachments/assets/90e95eac-51f9-497f-a994-150b529d6cd3" />
+<img width="1470" height="841" alt="Screenshot 2025-08-04 at 3 42 38 PM" src="https://github.com/user-attachments/assets/042f1f08-3e69-4e9e-ae43-c1d68bb3a8e4" />
+<img width="1470" height="841" alt="Screenshot 2025-08-04 at 3 42 53 PM" src="https://github.com/user-attachments/assets/f2b1b908-5e8e-419d-9905-0c65cf2dce02" />
+<img width="1470" height="841" alt="Screenshot 2025-08-04 at 3 42 58 PM" src="https://github.com/user-attachments/assets/12a824e6-834f-49c6-b2a7-206eb1f3ecc0" />
+
+<img width="1470" height="841" alt="Screenshot 2025-08-04 at 3 43 07 PM" src="https://github.com/user-attachments/assets/48cb9721-f15b-4710-ab09-f200433f2de4" />
+
 ## Features
 
 - **Live Prediction Markets:** Browse and join active polls.
